@@ -56,7 +56,7 @@ class MyPhpDocReader extends PhpDocReader {
     *
     * @return string|null Type of the property (content of var annotation)
     */
-   public function getPropertyClass(\ReflectionProperty $property) {
+   public function getPropertyClass(\ReflectionProperty $property): ?string {
      // Get the content of the @var annotation
      if (preg_match('/@var\s+([^\s]+)/', $property->getDocComment(), $matches)) {
        list(, $type) = $matches;
@@ -74,7 +74,7 @@ class MyPhpDocReader extends PhpDocReader {
     *
     * @return string|null Type of the property (content of var annotation)
     */
-   public function getParameterClass(\ReflectionParameter $parameter) {
+   public function getParameterClass(\ReflectionParameter $parameter): ?string {
      // Use reflection
      $parameterClass = $parameter->getClass();
      if ($parameterClass !== null) {
