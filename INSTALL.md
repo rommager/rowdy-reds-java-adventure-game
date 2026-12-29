@@ -38,7 +38,6 @@ These are not presumably required in production.
   - Node.js tools:
     - Node.js
     - NPM
-    - Bower
   - Java tools:
     - Eclipse
     - JUnit
