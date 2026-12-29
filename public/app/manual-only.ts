@@ -3,8 +3,10 @@ module app {
 
   main.config(routeConfig);
 
-  routeConfig.$inject = ["$routeProvider"];
-  function routeConfig($routeProvider: ng.route.IRouteProvider): void {
+  routeConfig.$inject = ["$routeProvider", "$locationProvider"];
+  function routeConfig($routeProvider: ng.route.IRouteProvider, $locationProvider: ng.ILocationProvider): void {
+    // AngularJS 1.6+ defaults to "#!"; keep the "#/" links this app uses.
+    $locationProvider.hashPrefix("");
     $routeProvider
       .when('/docs/:docName', {
         templateUrl: "./views/view-manual-inline.html",
