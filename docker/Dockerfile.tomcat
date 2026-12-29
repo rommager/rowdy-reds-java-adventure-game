@@ -12,7 +12,6 @@ COPY .externalToolBuilders/ .externalToolBuilders/
 COPY .settings/ .settings/
 COPY build.xml build.xml
 COPY java/ java/
-COPY target/ target/
 
 # Clean the project to ensure a fresh build
 RUN mvn clean

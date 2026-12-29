@@ -1,5 +1,7 @@
 node_modules
 public/lib
+public/docs/
+target/
 **/tmp/
 **/test-results
 **/docs/log
