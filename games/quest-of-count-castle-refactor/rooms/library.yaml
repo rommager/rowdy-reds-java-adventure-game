@@ -1,0 +1,28 @@
+name: Library
+picture: library_key.jpg
+description: >-
+  You are in a large library with book cases stacked from floor to ceiling.  Intricate
+  murals run along the top of the book cases, and there are carved wood panels in the
+  ceiling.
+exits:
+  north: study
+  east: cloak-room
+items:
+  rustyKey:
+    description: It's a dingy rusty key.
+    takeable: true
+    key: rusty
+    when_taken:
+      - picture: library.jpg
+  javadoc:
+    description: |-
+      Class Tablet
+      public class Tablet
+      extends Object
+
+      This class is empty, but can be used to type in Java methods to be used in the game.
+
+      Method Summary
+      ==============
+      No Methods Exist Yet
+    takeable: true

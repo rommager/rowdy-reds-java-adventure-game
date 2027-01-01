@@ -1,0 +1,8 @@
+name: North End of Corridor
+picture: corridor2fn.jpg
+description: You are in the North End of the corridor.
+exits:
+  west: map-room
+  north: grand-balcony
+  east: billiards-room
+  south: south-end-of-corridor

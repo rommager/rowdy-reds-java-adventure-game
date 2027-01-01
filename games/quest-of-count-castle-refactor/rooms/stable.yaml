@@ -1,0 +1,26 @@
+name: Stable
+picture: stables.jpg
+description: 'You are in a stable. The horses are all out in the pasture. '
+exits:
+  west: courtyard
+  south: smithery
+items:
+  tablet:
+    description: When equipped, the tablet allows you a place to type full Java methods.
+    takeable: true
+    wearable: >-
+      In order to use the tablet, click on the Tablet Code tab and type Java methods.
+      Once you have your Java methods ready to run, go back to the Command Line tab
+      and enter a method call.
+    tablet: true
+  horseShoe:
+    description: >-
+      It's a horse shoe.  You wonder if a horse threw it, or if it's just here for
+      luck.
+    takeable: true
+  saddle:
+    description: It's a well cared for and oiled saddle complete with a saddle blanket.
+    takeable: true
+  whip:
+    description: It's a horse whip.
+    takeable: true

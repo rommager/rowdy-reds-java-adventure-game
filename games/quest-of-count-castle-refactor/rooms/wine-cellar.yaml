@@ -1,0 +1,6 @@
+name: Wine Cellar
+picture: wineCellar.jpg
+description: You are in a wine cellar.
+exits:
+  west: boiler-room
+  south: cellar-storage-room

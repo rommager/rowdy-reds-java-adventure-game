@@ -1,0 +1,7 @@
+name: South End of Corridor
+picture: corridor2fs.jpg
+description: You are in the South End of the corridor.
+exits:
+  west: odd-bedroom
+  north: north-end-of-corridor
+  east: master-bedchambers

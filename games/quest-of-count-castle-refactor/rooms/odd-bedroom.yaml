@@ -1,0 +1,30 @@
+name: Odd Bedroom
+picture: oddBedroom.jpg
+description: >-
+  You are in a bedroom with three beds.  A fire crackles in the fireplace, making the
+  room soft, warm, and comfortable.
+exits:
+  east: south-end-of-corridor
+items:
+  beds:
+    description: |-
+      There are three beds in a row, and they all look the same.  Someone has carved into the headboards:
+
+      Bed[] beds = ???;  // one of these is just right
+
+      You do feel rather sleepy.
+    plural: true
+
+tablet_puzzle:
+  objects:
+    me: { class: Player, with: [Rowdy Red, 100] }
+    bedroom: { class: Bedroom }
+    beds: { type: 'Bed[]', from: bedroom.getBeds }
+  solved_when: bedroom.isSleptInJustRight
+  when_solved:
+    - say: >-
+        This bed is just right, and you fall fast asleep.  In your dream, three bears stand in front of
+        a locked door and whisper its secret phrase:  Goldilocks Sleeps.  You wake up feeling
+        that you could make a key out of that.
+  when_not_solved:
+    - say: You are still awake, and no closer to a good night's sleep.

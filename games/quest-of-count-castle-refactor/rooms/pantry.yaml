@@ -1,0 +1,15 @@
+name: Pantry
+picture: pantry_key.jpg
+description: >-
+  You descend down some stairs into in the kitchen pantry.  The pantry is stocked with
+  many dry goods.
+exits:
+  west: pantry-storage-room
+  south: kitchen
+items:
+  brassKey:
+    description: It's a nice and shiny brass key.
+    takeable: true
+    key: brass
+    when_taken:
+      - picture: pantry.jpg

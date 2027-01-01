@@ -1,0 +1,32 @@
+name: Top of Eastern Tower
+picture: eastTowerTop.jpg
+description: >-
+  You are in the top of a tower inside a graceful room containing beautiful glass
+  doors.  It's strange, because The Doors look like they would open to nowehere, since
+  you're in the top of a tower!
+exits:
+  down: base-of-eastern-tower
+items:
+  westDoor:
+    blocks: west
+    leads_nowhere: true
+    lock: Other Voices
+  northDoor:
+    blocks: north
+    leads_nowhere: true
+    lock: Strange Days
+  eastDoor:
+    blocks: east
+    leads_nowhere: true
+    lock: Full Circle
+  magicSword:
+    description: It's a magical enchanted sword.  Enscribed on the hilt is the word DRAGONBUSTER.
+    takeable: true
+    hidden: true                # until something reveals it
+
+when_all_open:
+  items: [westDoor, northDoor, eastDoor]
+  progress: "Doors left to open: {left}."     # said after each door but the last
+  then:
+    - reveal: magicSword
+    - say: You have solved the puzzle.  What's that you see over there?

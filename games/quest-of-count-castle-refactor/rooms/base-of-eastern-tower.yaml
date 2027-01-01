@@ -1,0 +1,9 @@
+name: Base of Eastern Tower
+picture: eastTower1.jpg
+description: >-
+  You are in a circular room with a spiral staircase leading up to the left. The
+  towers are the highest part of the castle were you can see for long distances at the
+  top
+exits:
+  up: top-of-eastern-tower
+  south: servants-quarters

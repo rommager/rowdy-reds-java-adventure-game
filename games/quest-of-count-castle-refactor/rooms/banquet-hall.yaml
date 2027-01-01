@@ -1,0 +1,20 @@
+name: Banquet Hall
+picture: banquetHall.jpg
+description: >-
+  You are in the banquet hall. Life of the Medieval castle revolves around the Banquet
+  Hall and its festivities
+exits:
+  west: grand-hall
+  north: back-hallway
+  east: kitchen
+  south: conservatory
+items:
+  door:
+    blocks: east
+    locked: true                # no key fits
+  poster:
+    description: |-
+      You examine the poster and are puzzled. It appears to be a poster for the band "The Doors" for their album "Strange Days"...
+
+      What in the world is a poster for The Doors doing in a medieval castle, and why on Earth is it in the banquet hall????
+    takeable: true

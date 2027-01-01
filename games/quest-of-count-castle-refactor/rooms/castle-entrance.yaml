@@ -1,0 +1,17 @@
+name: Castle Entrance
+picture: castleEntrance.png
+description: >-
+  You are at the edge of a forest and are standing in front of a castle.  This castle
+  is a grand residence contain many magnificent rooms to explore. The castle's door
+  lies to the north.
+exits:
+  north: foyer
+  south: forest
+items:
+  sign:
+    description: |-
+      The sign reads:
+       ->  Warning - Beware of the...
+
+      The rest of the sign appears to be burned away.
+    takeable: true

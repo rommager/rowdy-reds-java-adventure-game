@@ -1,0 +1,20 @@
+name: Study
+picture: study.jpg
+description: >-
+  You are in a private study lined with stained glass windows, and an ornately carved
+  desk.  A small note rests on the desk.
+exits:
+  north: art-gallery
+  east: western-end-of-tapestry-room
+  south: library
+items:
+  note:
+    description: |-
+      The note reads:
+
+      To whom it may concern,
+
+      It's worthwhile to make sure you don't pick up too many items of limited usefulness. You can only carry just a couple items at a time, and if you pick up an item in your hand (variable) where you're already carrying something then the old item is lost forever, possibly leaving you unable to complete your quest.  If that happens, then you can type 'reset' and try your quest again.
+
+       You think to yourself that seems kind of limiting..  Sure would be nice if you had a bag or something to carry more stuff.
+    takeable: true

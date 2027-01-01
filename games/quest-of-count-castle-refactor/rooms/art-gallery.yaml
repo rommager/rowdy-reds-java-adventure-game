@@ -1,0 +1,23 @@
+name: Art Gallery
+picture: artGallery.jpg
+description: You are in the castle art gallery.
+exits:
+  south: study
+items:
+  javadoc:
+    description: |
+      Class Door
+      public class Door
+      extends LockableObject
+
+      Method Summary
+      ==============
+      void               close()
+                         Closes the door.
+      void               lock(Key key)
+                         Closes and locks the door with the provided key.
+      void               open()
+                         Opens the door if it is closed and unlocked.
+      void               unlock(Key key)
+                         Unlocks door with provided key and opens it.
+    takeable: true

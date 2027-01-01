@@ -1,0 +1,7 @@
+name: Rack Room
+picture: rackRoom.jpg
+description: >-
+  You are in a rack room.  There are various devices of torture all around.  You
+  really don't like being here.
+exits:
+  north: hall-of-mirrors

@@ -1,0 +1,35 @@
+name: Treasury Room
+picture: treasury.jpg
+description: >-
+  You are in a massive treasury room, and in front of you, guarding the treasure
+  hoard, is a huge red dragon!
+exits:
+  north: alcove
+items:
+  dragon:
+    description: It's a massive red dragon!
+
+tablet_puzzle:
+  objects:
+    me: { class: Player, with: [Rowdy Red, 100] }
+    dragon: { class: Dragon, with: [Dragon, 1000] }
+    healingSalve: { class: Salve, with: [7, 50] }
+    sword:                      # the first line that applies is used
+      - { if_holding: sword, class: Weapon, with: [sword, 45, 0, $me] }
+      - { if_holding: magicSword, class: Weapon, with: [sword, 75, 0, $me] }
+      - { class: Weapon, with: [sword, 1, 0, $me] }
+    magicSword: { same_as: sword }
+    shield:
+      - { if_holding: shield, class: Shield, with: [0.91, 0.80] }
+      - { class: Shield, with: [0.02, 0.01] }
+    crossbow:
+      - { if_holding: crossbow, class: Weapon, with: [crossbow, 40, 35, $me] }
+      - { class: Weapon, with: [crossbow, 8, 5, $me] }
+  solved_when: not dragon.isAlive
+  fails_on: [CharacterDeadException]
+  when_solved:
+    - say: You defeated the dragon!
+    - move_player: certificate-of-completion
+  when_not_solved:
+    - say: You died!
+    - move_player: limbo

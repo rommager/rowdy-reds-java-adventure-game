@@ -1,0 +1,10 @@
+# The game's main file. Rooms are in rooms/, one file each; the file name is the room's id.
+# See engine/README.md for every word these files can use.
+title: Quest of Count Castle Refactor
+goal: Explore our tiny castle and battle the dragon if you dare.
+start: castle-entrance
+dark_picture: darkRoom.jpg
+
+# Classes the player may create on the command line, as in
+#   leftHand = new Key("some phrase");
+player_can_create: [Key]

@@ -1,0 +1,11 @@
+name: Pantry Storage Room
+picture: pantryStorage_handle.jpg
+description: You are in what appears to be a storage room.
+exits:
+  east: pantry
+items:
+  handle:
+    description: It is a handle of some sort.  I wonder what it goes to?
+    takeable: true
+    when_taken:
+      - picture: pantryStorage.jpg

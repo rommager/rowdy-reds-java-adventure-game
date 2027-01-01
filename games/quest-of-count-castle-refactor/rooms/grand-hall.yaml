@@ -1,0 +1,9 @@
+name: Grand Hall
+picture: grandHall.jpg
+description: >-
+  You are in the Grand Hall. Beautiful high ceiling and a grand statue give this room
+  its name
+exits:
+  north: grand-staircase
+  east: banquet-hall
+  south: eastern-end-of-tapestry-room

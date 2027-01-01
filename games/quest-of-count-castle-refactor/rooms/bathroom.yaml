@@ -1,0 +1,21 @@
+name: Bathroom
+picture: bathroom.jpg
+description: You are in a bathroom that is off the master bed chambers.
+exits:
+  south: master-bedchambers
+items:
+  bathroomReader:
+    description: |-
+      You open the Bathroom Reader, expecting to see all kinds of interesting articles of fascination that surely accompanies the King while he sits on his throne, but instead you're startled to find that book only contains blank pages, except for only one:
+
+      Class Lamp
+      public class Lamp
+      extends Object
+
+      Lamp class is able to bring light to other objects to make things more visible.  This implementation of a lamp is a magical implementation in that the lamp must be wound in order to produce light.
+
+      Method Summary
+      ==============
+      void               wind()
+                         Powers the lamp so it will be lit for a short while.
+    takeable: true

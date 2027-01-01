@@ -1,0 +1,8 @@
+name: Map Room
+picture: mapRoom.jpg
+description: >-
+  You are in a strange room were maps once hung on the walls and stories were once
+  told of great travel adventures.
+exits:
+  north: observatory
+  east: north-end-of-corridor

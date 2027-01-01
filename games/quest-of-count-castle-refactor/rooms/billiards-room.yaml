@@ -1,0 +1,28 @@
+name: Billiards Room
+picture: billiardsRoom.jpg
+description: You are in a billiards room.
+exits:
+  west: north-end-of-corridor
+items:
+  javadoc:
+    description: |-
+      Class Crank
+      public class Crank
+      extends Object
+
+      Method Summary
+      ==============
+      void               setHandle(Handle handle)
+                         Puts handle in position so the crank can be turned.
+      void               turn()
+                         Turns the crank one turn.
+
+      Class Portcullis
+      public class Portcullis
+      extends Object
+
+      Method Summary
+      ==============
+      boolean            isRaised()
+                         Returns true if the portcullis is open and locked into place.
+    takeable: true

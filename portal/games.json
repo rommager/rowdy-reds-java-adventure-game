@@ -6,6 +6,13 @@
       "description": "Explore Count Castle with Rowdy Red and write real Java code to solve its puzzles.",
       "url": "classic/",
       "image": "classic/img/Quest of Count Castle/castleEntrance.png"
+    },
+    {
+      "title": "Quest of Count Castle Refactor",
+      "edition": "New engine, in progress",
+      "description": "The same castle on the new game engine.",
+      "url": "play/?game=quest-of-count-castle-refactor",
+      "image": "play/images/quest-of-count-castle-refactor/castleEntrance.png"
     }
   ]
 }

@@ -1,0 +1,12 @@
+name: Limbo
+picture: limbo.jpg
+description: >-
+  You are floating in limbo.  The feeling of death is all around you, but, you feel
+  that you may still have a way.  Perhaps you have another chance?
+exits:
+  up: forest
+  west: forest
+  north: forest
+  east: forest
+  south: forest
+  down: forest

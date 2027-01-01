@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rowdy Red's Java Adventures</title>
+    <link rel="stylesheet" href="play.css">
+  </head>
+  <body>
+    <header>
+      <h1 id="title">Rowdy Red's Java Adventures</h1>
+      <button type="button" id="help">How to play</button>
+      <a href="../">All games</a>
+    </header>
+    <main>
+      <img id="picture" alt="">
+      <section id="play">
+        <pre id="console" tabindex="0" aria-live="polite" aria-label="Story">Loading the game...</pre>
+        <div id="tabs" role="tablist" hidden>
+          <button type="button" role="tab" id="command-tab" aria-controls="command-panel" aria-selected="true">Command Line</button>
+          <button type="button" role="tab" id="tablet-tab" aria-controls="tablet-panel" aria-selected="false">Tablet Code</button>
+        </div>
+        <form id="command-panel">
+          <label for="command">&gt;</label>
+          <input id="command" type="text" aria-label="Command" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" maxlength="1000">
+        </form>
+        <div id="tablet-panel" hidden>
+          <textarea id="tablet" aria-label="Tablet code, in Java" spellcheck="false" autocapitalize="off"></textarea>
+        </div>
+      </section>
+    </main>
+    <footer id="status"></footer>
+
+    <dialog id="manual">
+      <h2>How to play</h2>
+      <p>Type a command and press Enter. Some are plain words, and many are real Java statements, so mind the capital letters and semicolons.</p>
+      <table>
+        <tr><td><code>n</code> <code>s</code> <code>e</code> <code>w</code> <code>u</code> <code>d</code></td><td>Walk north, south, east, west, up or down</td></tr>
+        <tr><td><code>look</code></td><td>Look around the room</td></tr>
+        <tr><td><code>inspect sign</code></td><td>Look closely at something</td></tr>
+        <tr><td><code>leftHand = key;</code></td><td>Pick something up. Your hands are variables: a new value replaces the old one, which is then lost</td></tr>
+        <tr><td><code>door.unlock(leftHand);</code></td><td>Call a method on something, here with the item in your hand</td></tr>
+        <tr><td><code>equip(cloak);</code></td><td>Wear or equip something</td></tr>
+        <tr><td><code>help</code></td><td>List every command</td></tr>
+        <tr><td><code>reset</code></td><td>Start again</td></tr>
+      </table>
+      <p>Once you find and equip a tablet, a Tablet Code tab appears. Write Java methods there, then run one from the command line:</p>
+      <pre>public void sayHello() {
+  System.out.println("Hello!");
+}</pre>
+      <p><code>tablet.sayHello();</code></p>
+      <p>Press the up arrow to bring back earlier commands.</p>
+      <form method="dialog"><button>Close</button></form>
+    </dialog>
+
+    <dialog id="goodbye">
+      <h2>Thank you for playing!</h2>
+      <p>Your game is saved in this browser session, so you can come back to it.</p>
+      <form method="dialog"><button>Keep playing</button> <a href="../">All games</a></form>
+    </dialog>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ace/1.43.3/ace.min.js"></script>
+    <script src="play.js"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+name: Armory
+picture: armory_shield.jpg
+description: 'You are in an armory. Knights used the the equipment in epic battles. '
+exits:
+  north: portcullis
+items:
+  shield:
+    description: It's a beautiful black shield with a red incription of a dragon's head.
+    takeable: true
+    when_taken:
+      - picture: armory.jpg

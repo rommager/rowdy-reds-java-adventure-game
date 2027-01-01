@@ -5,6 +5,13 @@ WORKDIR /app
 COPY classic/composer.json classic/composer.lock* ./
 RUN composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader --no-progress
 
+# Builder: the same for the new engine
+FROM composer:2 AS engine-vendor
+WORKDIR /app
+COPY engine/composer.json engine/composer.lock ./
+COPY engine/src/ src/
+RUN composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader --no-progress
+
 # Runtime: PHP-FPM
 FROM php:8.6-fpm
 # Install small tooling commonly required by PHP projects (adjust as needed)
@@ -20,6 +27,7 @@ WORKDIR /var/www/html
 # COPY classic/app/ /var/www/classic/app
 # COPY classic/games/ /var/www/classic/games
 COPY --from=vendor /app/vendor /var/www/classic/vendor
+COPY --from=engine-vendor /app/vendor /var/www/engine/vendor
 
 # Ensure webserver user owns the files
 RUN chown -R www-data:www-data /var/www

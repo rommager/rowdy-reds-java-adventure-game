@@ -1,0 +1,8 @@
+name: Grand Balcony
+picture: grandBalcony.jpg
+description: You are on a grand balcony that is overlooking the Grand Hall below.
+exits:
+  west: observatory
+  east: drawing-room
+  south: north-end-of-corridor
+  down: grand-staircase

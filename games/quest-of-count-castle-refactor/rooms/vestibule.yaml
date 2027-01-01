@@ -1,0 +1,6 @@
+name: Vestibule
+picture: vestibule.jpg
+description: You are in a small vestibule.
+exits:
+  west: base-of-western-tower
+  east: foyer

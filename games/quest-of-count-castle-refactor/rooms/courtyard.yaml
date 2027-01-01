@@ -1,0 +1,27 @@
+name: Courtyard
+picture: courtyard.jpg
+description: >-
+  You are in the castle courtyard. This Courtyards provide great comforts which
+  include light, privacy, security, and tranquillity. 
+exits:
+  west: kitchen
+  east: stable
+items:
+  javadoc:
+    description: |-
+      Class Dragon
+      public class Dragon
+      extends Enemy
+
+      Method Summary
+      ==============
+      boolean            isFlying()
+                         Returns true if the dragon is flying
+      boolean            isInhaling()
+                         Returns true if the dragon is inhaling so that it may breathe fire.
+      boolean            isAlive()
+                         Returns true if the dragon is alive.
+    takeable: true
+  flower:
+    description: It's a beautiful flower with a pleasant aroma.
+    takeable: true

@@ -1,0 +1,30 @@
+name: Portcullis
+picture: portcullis.jpg
+description: >-
+  You are in a room with a portcullis (large gate) on the southern side.  You also see
+  a winch on the wall.
+exits:
+  north: boiler-room
+  south: armory
+items:
+  portcullis:
+    blocks: south
+    locked: true                # no key fits; only the puzzle opens it
+  crank:
+    description: It's a crank that turns the winch.  There is a place for a handle.
+
+tablet_puzzle:
+  needs:
+    - holding: handle
+      otherwise: It looks like there is a place for a handle.  You can't possibly turn the crank without a handle.
+  objects:
+    portcullis: { class: Portcullis, with: [winch] }
+    crank: { class: Crank, with: [$portcullis, winch] }
+    handle: { class: Handle }
+  solved_when: portcullis.isRaised
+  when_solved:
+    - say: You have solved the puzzle in the room.  The door is now open.
+    - open: portcullis
+    - picture: portcullis_open.jpg
+  when_not_solved:
+    - say: You ran some Java code but it didn't seem to have any effect.
