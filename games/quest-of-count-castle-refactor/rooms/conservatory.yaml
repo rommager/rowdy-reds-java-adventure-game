@@ -1,0 +1,40 @@
+name: Conservatory
+picture: conservatory.jpg
+description: >-
+  You are in a beautiful conservatory with many exotic plants and a greenhouse
+  ceiling.
+exits:
+  west: foyer
+  north: banquet-hall
+  east: lounge
+items:
+  javadoc:
+    description: |
+      Class Player
+      public class Player
+      extends Object
+
+      Field Summary
+      =============
+      protected Object   leftHand
+      protected Object   rightHand
+
+      Method Summary
+      ==============
+      void               moveNorth()
+                         Moves player to a room in the Northern direction, if a room exists in that direction.
+      void               moveEast()
+                         Moves player to a room in the Eastern direction, if a room exists in that direction.
+      void               moveSouth()
+                         Moves player to a room in the Southern direction, if a room exists in that direction.
+      void               moveWest()
+                         Moves player to a room in the Western direction, if a room exists in that direction.
+      void               moveUp()
+                         Moves player to a room above current position, if a such a passage exists in that direction (i.e. stairs).
+      void               moveDown()
+                         Moves player to a room below current position, if a such a passage exists in that direction (i.e. stairs).
+      void               equip(Equipment item)
+                         Allows player to wear a piece of equipment (i.e. wearable items or items with shoulder straps)
+      int                getHealthPoints()
+                         Returns the number of health points the player has, which can be between 100 and 0.  When player health points reach zero, then the player dies and the game is over.
+    takeable: true

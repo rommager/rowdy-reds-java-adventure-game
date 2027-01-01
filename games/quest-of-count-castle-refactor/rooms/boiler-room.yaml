@@ -1,0 +1,13 @@
+name: Boiler Room
+picture: boilerRoom.jpg
+description: 'You are in a boiler boom. Strange noises come from all the weird machinery. '
+exits:
+  west: hall-of-mirrors
+  east: wine-cellar
+  south: portcullis
+items:
+  poster:
+    description: >-
+      A boiler room is such an odd place for a poster!  It's for the band "The Doors"
+      for the album titled "Full Circle"
+    takeable: true

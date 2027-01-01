@@ -1,0 +1,12 @@
+name: Lounge
+picture: lounge.jpg
+description: >-
+  You are in a lounge decorated with many paintings, and nice comfortable
+  seating.  There is a door to the east.
+exits:
+  west: conservatory
+  east: butlers-quarters
+items:
+  door:
+    blocks: east
+    lock: rusty

@@ -1,0 +1,10 @@
+name: Alcove
+picture: alcove.jpg
+description: You are in a small alcove.  There is a large door to the south.
+exits:
+  east: hall-of-mirrors
+  south: treasury-room
+items:
+  door:
+    blocks: south
+    lock: Goldilocks Sleeps     # any Key with this phrase opens it

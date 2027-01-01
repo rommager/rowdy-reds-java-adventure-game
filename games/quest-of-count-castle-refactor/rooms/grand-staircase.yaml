@@ -1,0 +1,8 @@
+name: Grand Staircase
+picture: grandStaircase.jpg
+description: >-
+  You are at a magnificent staircase at the north end of the Grand Hall. The steps are
+  made of decorative marble where king and queens have passed
+exits:
+  up: grand-balcony
+  south: grand-hall

@@ -1,0 +1,7 @@
+name: Back Hallway
+picture: hallway1.jpg
+description: You are in a hallway.
+exits:
+  west: infirmary
+  east: servants-quarters
+  south: banquet-hall

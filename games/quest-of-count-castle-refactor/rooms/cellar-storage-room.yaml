@@ -1,0 +1,33 @@
+name: Cellar Storage Room
+picture: cellarStorage.jpg
+description: You are in a cellar storage room of sorts.
+exits:
+  north: wine-cellar
+items:
+  safe:
+    description: |-
+      It's a decent sized heavy safe.  There's three combination digits on there, but you can't see the numbers for some reason. You can only see ??? where the numbers are supposed to be. They are inscribed as:
+
+      int c1 = ??? , c2 = ???, c3 = ???;  // combination digits
+    locked: true                # no key fits; only the puzzle opens it
+    contains:
+      crossbow:
+        description: >-
+          It's an awesome looking magical crossbow!  There's no bolts needed with this
+          crossbow, as it fires magical bolts.
+        takeable: true
+        when_taken:
+          - picture: cellarStorage.jpg
+
+tablet_puzzle:
+  objects:                      # what the player's Java can use
+    safe: { class: Combination }
+    c1: { type: int, from: safe.getStart }
+    c2: { type: int, value: 0 }
+    c3: { type: int, value: 0 }
+  solved_when: safe.isOpen      # asked after the player's method runs
+  when_solved:
+    - say: You have solved the puzzle in the room.  You have cracked the safe.  Take a look inside.
+    - open: safe
+  when_not_solved:
+    - say: You ran some Java code but it didn't seem to have any effect.

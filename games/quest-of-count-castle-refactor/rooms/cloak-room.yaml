@@ -1,0 +1,19 @@
+name: Cloak Room
+picture: cloakRoom.jpg
+description: You are in a small alcove for storing cloaks, gloves, and the like.
+exits:
+  west: library
+  north: western-end-of-tapestry-room
+items:
+  clothCloak:
+    description: It's an old cloth cloak.
+    takeable: true
+    wearable: You put on the old cloth cloak.  It makes you feel warm.
+  crystalCloak:
+    description: >-
+      It's a magically enchanted cloak.  It almost looks transparent and the cloth
+      feels light and airy.  There's not really any other way to describe it other
+      than calling it a crystal cloak.  The very curious thing is that when you run
+      your hand behind the cloak, it looks like your hand disappears!  Very curious!
+    takeable: true
+    wearable: You put on the crystal cloak.  Somehow you feel lighter and more nimble.

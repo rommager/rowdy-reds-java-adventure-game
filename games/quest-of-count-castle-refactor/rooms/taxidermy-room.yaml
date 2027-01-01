@@ -1,0 +1,39 @@
+name: Taxidermy Room
+picture: taxidermyRoom_dog.jpg
+description: >-
+  You are in a trophy room, filled with many mounted exotic animals from all over the
+  world.  The master of the castle must be quite the hunter. One animal in particular
+  catches your eye, particularly because it is not a taxidermy trophy.  It is a
+  sizeable dog sitting squarely in the way of the northern exit, and he's watching you
+  intently.  A bowl also sits on the floor nearby.
+exits:
+  north: chess-room
+  south: western-end-of-tapestry-room
+items:
+  dog:
+    description: It's a sizeable looking dog is sitting by the northern door, watching you alertly.
+    blocks: north
+    blocked_message: The dog growls menacingly.
+    states:
+      eating:
+        description: The dog is eating the lambChop.
+        when_inspected:
+          - set_state: { dog: happy, bowl: happy }
+      happy:
+        description: The dog is now satisfied from eating and smiles at you. You are a new best friend.
+  bowl:
+    description: It's an empty bowl sitting on the floor.
+    accepts: [lambChop]
+    when_filled:
+      - say: The dog runs over and starts eating lambChop from the bowl.
+      - remove: lambChop
+      - unblock: dog
+      - set_state: { dog: eating, bowl: eating }
+      - picture: taxidermyRoom.jpg
+    states:
+      eating:
+        description: The dog is licking the bowl clean.
+        when_inspected:
+          - set_state: { dog: happy, bowl: happy }
+      happy:
+        description: Only crumbs remain in the bowl.

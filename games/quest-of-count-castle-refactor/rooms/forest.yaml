@@ -1,0 +1,15 @@
+name: Forest
+picture: forest.jpg
+description: >-
+  You are standing in a forest.  There are trees all around you.  A path leads north.
+exits:
+  north: castle-entrance
+items:
+  sign:
+    description: |-
+      The sign reads:
+
+      I'm a lonely, lonely sign in a lonely, old, creepy forest, and nobody ever visits me. Since you are so very nice to visit me, I will let you in on a tiny little secret. A lamp can be used for more than just lighting up dark rooms. Sometimes the extra light can help you see other things hidden in the shadows!  I hope that helps!  Thank you for visiting me!
+
+      Hmm... Seems kind of wordy for an old wooden sign in the creepy old woods, by the craggy cliff, in the creepy country wherever you are, that nobody goes to, on the a tail on the frog on the bump on the log in the hole in the bottom of the sea.
+    takeable: true

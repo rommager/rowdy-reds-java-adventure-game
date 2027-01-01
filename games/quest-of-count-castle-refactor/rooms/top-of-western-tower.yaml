@@ -1,0 +1,21 @@
+name: Top of Western Tower
+picture: westTowerTop.jpg
+description: You are in the top of a tower.
+exits:
+  down: base-of-western-tower
+items:
+  javadoc:
+    description: |
+      Class Bed
+      public class Bed
+      extends Object
+
+      Method Summary
+      ==============
+      boolean            isTooSoft()
+                         Returns whether or not the bed is too soft.
+      boolean            isTooHard()
+                         Returns whether or not the bed is too hard.
+
+      Someone has added in pencil:  me.sleep(bed); is for the bed that is neither.
+    takeable: true

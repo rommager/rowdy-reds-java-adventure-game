@@ -1,0 +1,17 @@
+name: Smithery
+picture: smithery.jpg
+description: >-
+  You are in a smithery. Here the blacksmith would work with a forge making iron
+  utensils, horseshoes, weapons and repairing armour.
+exits:
+  north: stable
+items:
+  hammer:
+    description: It's a good heavy hammer.
+    takeable: true
+  anvil:
+    description: It's a well used anvil.
+    takeable: true
+  sword:
+    description: It's a basic sword.
+    takeable: true

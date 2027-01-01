@@ -1,0 +1,24 @@
+name: Observatory
+picture: observatory.jpg
+description: >-
+  You are in a sophisticated observatory. A large telescope sits on the floor looking
+  towards the heavens. Books line the walls with information on the constellations.
+exits:
+  east: grand-balcony
+  south: map-room
+items:
+  telescope:
+    description: |-
+      You peer into the telescope and expect to see brilliant stars, constellations, and other heavenly bodies, but much to your surprise, you see that the telescope instead shows you the following:
+
+      Class Key
+      public class Key
+      extends Object
+
+      Key is a class used to unlock any LockableObject.  In order for a LockableObject to be unlocked with a given key the secretPhrase must match the secretPhrase already within the LockableObject.
+
+      Constructor Summary
+      ===================
+      Key(String secretPhrase)
+      Constructs a new key with the provided secretPhrase.
+    takeable: true

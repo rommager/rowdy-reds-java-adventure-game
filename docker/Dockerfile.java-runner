@@ -1,0 +1,10 @@
+# Runs the tablet code that players write for games on the new engine
+FROM eclipse-temurin:25-jdk
+
+COPY engine/runner/ /src/
+RUN javac -d /runner /src/*.java && rm -r /src \
+ && useradd --system --no-create-home runner
+
+USER runner
+EXPOSE 8081
+CMD ["java", "-Xmx256m", "-cp", "/runner", "JavaRunner", "/var/www/games", "8081"]

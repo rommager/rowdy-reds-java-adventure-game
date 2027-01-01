@@ -1,0 +1,14 @@
+name: Drawing Room
+picture: drawingRoom.jpg
+description: >-
+  You are in a Drawing it houses numerous family portraits created by famous painters.
+  Artisans would frequent this room.
+exits:
+  west: grand-balcony
+items:
+  note:
+    description: |-
+      The note reads:
+
+      The queen, rooks, and bishops hold considerable power.  They are able to advance across all ranks of the board in a single move.  Anyone who is able to advance all the ranks on the board in one move is bound to find something special.
+    takeable: true

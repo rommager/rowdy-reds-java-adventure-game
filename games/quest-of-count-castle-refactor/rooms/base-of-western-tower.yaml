@@ -1,0 +1,6 @@
+name: Base of Western Tower
+picture: westTower1.jpg
+description: You are in a circular room with a spiral staircase leading up to the right.
+exits:
+  up: top-of-western-tower
+  east: vestibule

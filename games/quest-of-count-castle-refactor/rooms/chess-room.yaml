@@ -1,0 +1,17 @@
+name: Chess Room
+picture: chessRoom.jpg
+description: You see a room with a chess board on the floor in front of you.
+dark: true
+exits:
+  south: taxidermy-room
+
+tablet_puzzle:
+  objects:
+    chessBoard: { class: ChessBoard }
+  solved_when: chessBoard.isSolved
+  when_solved:
+    - say: You have solved the puzzle in the room.
+    - connect: { down: hall-of-mirrors }     # adds the way down, and the way back up
+    - picture: chessRoom_stairs.jpg
+  when_not_solved:
+    - say: You ran some Java code but it didn't seem to have any effect.

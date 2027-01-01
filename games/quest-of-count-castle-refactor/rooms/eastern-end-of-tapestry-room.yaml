@@ -1,0 +1,9 @@
+name: Eastern End of Tapestry Room
+picture: tapestryE.jpg
+description: >-
+  You are in the east end of a long hall lined with ornate tapestries.  The room
+  continues to the west.
+exits:
+  west: western-end-of-tapestry-room
+  north: grand-hall
+  south: foyer

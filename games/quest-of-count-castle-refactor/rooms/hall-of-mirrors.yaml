@@ -1,0 +1,15 @@
+name: Hall of Mirrors
+picture: hallofMirrors.jpg
+description: >-
+  You are in a hall of mirrors. If you look too closely your eyes will deceive you
+  making it difficult to figure out what the true dimensions of this room really are.
+exits:
+  west: alcove
+  east: boiler-room
+  south: rack-room
+items:
+  backpack:
+    description: It is a backpack.  You can use it like a Java array when equipped.
+    takeable: true
+    wearable: You have equipped the backpack. You can use it like a Java array.
+    slots: 5

@@ -1,0 +1,16 @@
+name: Kitchen
+picture: kitchen_lambchop.jpg
+description: >-
+  You are in the kitchen.  The smell of freshly cooked meat still lingers heavily in
+  the air.
+exits:
+  west: banquet-hall
+  north: pantry
+  east: courtyard
+  south: butlers-quarters
+items:
+  lambChop:
+    description: It's a chop of lamb.
+    takeable: true
+    when_taken:
+      - picture: kitchen.jpg

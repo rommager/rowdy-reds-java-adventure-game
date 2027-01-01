@@ -1,0 +1,10 @@
+name: Western End of Tapestry Room
+picture: tapestryW.jpg
+description: >-
+  You are in the west end of a long hall lined with ornate tapestries.  The room
+  continues to the east.
+exits:
+  west: study
+  north: taxidermy-room
+  east: eastern-end-of-tapestry-room
+  south: cloak-room

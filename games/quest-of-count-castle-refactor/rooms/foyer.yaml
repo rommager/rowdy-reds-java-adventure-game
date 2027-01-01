@@ -1,0 +1,10 @@
+name: Foyer
+picture: foyer.jpg
+description: >-
+  You are in a foyer. Intricate stonework flooring and the stone walls have been
+  polished until it shines. Decorative lamps line the walls.
+exits:
+  west: vestibule
+  north: eastern-end-of-tapestry-room
+  east: conservatory
+  south: castle-entrance

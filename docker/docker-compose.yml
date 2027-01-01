@@ -8,6 +8,8 @@ services:
       - ../classic/public:/var/www/classic/public:ro
       - ../classic/app:/var/www/classic/app:ro
       - ../classic/games:/var/www/classic/games:ro
+      - ../engine/public:/var/www/engine/public:ro
+      - ../games:/var/www/games:ro
       - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
     depends_on:
       - phpapp
@@ -24,8 +26,16 @@ services:
       - ../classic/public:/var/www/classic/public:ro
       - ../classic/app:/var/www/classic/app:ro
       - ../classic/games:/var/www/classic/games:ro
+      - ../engine/public:/var/www/engine/public:ro
+      - ../engine/src:/var/www/engine/src:ro
+      - ../engine/bin:/var/www/engine/bin:ro
+      - ../games:/var/www/games:ro
     depends_on:
       - tomcat
+      - java-runner
+    networks:
+      - default
+      - java-runner
     restart: always
   tomcat:
     build:
@@ -36,4 +46,29 @@ services:
 #    ports:
 #      - "9081:8080"
     restart: always
-    
+
+  # Runs Java that players wrote, so it gets no network but the PHP container's,
+  # a read-only disk, and limits on memory and processes.
+  java-runner:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile.java-runner
+    volumes:
+      - ../games:/var/www/games:ro
+    networks:
+      - java-runner
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    mem_limit: 768m
+    pids_limit: 400
+    restart: always
+
+networks:
+  java-runner:
+    internal: true

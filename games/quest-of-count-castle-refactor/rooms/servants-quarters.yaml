@@ -1,0 +1,21 @@
+name: Servants' Quarters
+picture: servantsQuarters.jpg
+description: >-
+  You are in a humble servant's quarters.  The furniture is meager, and the only item
+  of note is an old wooden footLocker sitting on the floor.
+exits:
+  west: back-hallway
+  north: base-of-eastern-tower
+items:
+  footLocker:
+    description: It's a servant's simple footLocker chest that is sitting on the floor.
+    lock: brass
+    when_opened:
+      - picture: servantsQuarters_lamp.jpg
+    contains:
+      lamp:
+        description: You found a lamp.  A lamp can light your way through dark places.
+        takeable: true
+        windable_light: true
+        when_taken:
+          - picture: servantsQuarters.jpg

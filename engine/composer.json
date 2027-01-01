@@ -1,0 +1,11 @@
+{
+  "name": "rowdy-red/engine",
+  "description": "Generic text adventure engine. Each game is a folder in games/.",
+  "require": {
+    "php": ">=8.2",
+    "symfony/yaml": "^7.0"
+  },
+  "autoload": {
+    "psr-4": { "Engine\\": "src/" }
+  }
+}
