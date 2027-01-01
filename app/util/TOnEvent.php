@@ -2,10 +2,7 @@
 
 namespace util;
 
-require_once __DIR__.'/../../vendor/autoload.php';
 require_once 'PubSubMessageQueue.php';
-
-use \Opis\Closure\SerializableClosure;
 
 trait TOnEvent
 {
@@ -23,7 +20,7 @@ trait TOnEvent
     if (!array_key_exists($event, $this->events))
       $this->events[$event] = array();
     if ($closure) {
-      array_push($this->events[$event], new SerializableClosure($closure));
+      array_push($this->events[$event], $closure);
       if (is_a($this, "\components\BaseComponent")) {
         if ($this->getParent())
           $gameObject = $this->getParent()->getName();
