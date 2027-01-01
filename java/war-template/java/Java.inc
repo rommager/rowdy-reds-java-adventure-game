@@ -698,8 +698,7 @@ function __construct($handler) {
 $this->handler=$handler;
 $this->parser=xml_parser_create();
 xml_parser_set_option($this->parser,XML_OPTION_CASE_FOLDING,0);
-xml_set_object($this->parser,$this);
-xml_set_element_handler($this->parser,"begin","end");
+xml_set_element_handler($this->parser,array($this,"begin"),array($this,"end"));
 xml_parse($this->parser,"<F>");
 $this->level=0;
 }
