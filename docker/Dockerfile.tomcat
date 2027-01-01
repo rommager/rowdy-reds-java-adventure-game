@@ -31,5 +31,9 @@ RUN rm -rf /usr/local/tomcat/webapps/*
 # Copy the WAR file from the builder stage to Tomcat's webapps directory
 COPY --from=builder /app/java/bin/deploy/CustomJavaBridge.war /usr/local/tomcat/webapps/cc-development.war
 
+# The tablet compiles player code against this JAR. PHP passes its path to Tomcat
+# (see app/java/TabletCompilerService.php), so it must match the PHP container's layout.
+COPY --from=builder /app/java/war-template/WEB-INF/lib/edu.radford.rowdyred.jar /var/www/java/war-template/WEB-INF/lib/edu.radford.rowdyred.jar
+
 EXPOSE 8080
 CMD ["catalina.sh", "run"]
