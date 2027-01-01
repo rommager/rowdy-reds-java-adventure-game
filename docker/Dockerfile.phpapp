@@ -6,7 +6,7 @@ COPY ../composer.json ../composer.lock* ./
 RUN composer install --no-dev --prefer-dist --no-interaction --optimize-autoloader --no-progress
 
 # Runtime: PHP-FPM
-FROM php:8.2-fpm
+FROM php:8.5-fpm
 # Install small tooling commonly required by PHP projects (adjust as needed)
 RUN apt-get update && apt-get install -y --no-install-recommends \
     zip unzip git \
