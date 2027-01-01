@@ -83,6 +83,8 @@ You must allow PHP to accept requests whenever .php is encountered along a URL r
 
 We tried to use Apache Tomcat 8, but for some reason it never wanted to load the servlet. Apache Tomcat 7 worked, so we used it. There is no hypothetical reason it cannot work with Apache Tomcat 8 (nor any other JEE server), but we know Tomcat 7 works.
 
+*Update:* The Docker setup in the [docker](docker) folder uses Tomcat 11 on Java 25. Tomcat 10 and newer renamed the servlet classes that the PHP/Java Bridge uses, so `CustomJavaBridge.war` must be converted with the Apache Tomcat Migration Tool for Jakarta EE before you deploy it there. [Dockerfile.tomcat](docker/Dockerfile.tomcat) does this for you. Building the `.war` now needs Java 17 or higher.
+
 ## Obtain Source Code
 
 Check out [README.md](README.md) for instructions on how to obtain project source code.
