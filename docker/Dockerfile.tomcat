@@ -1,5 +1,5 @@
 # Stage 1: Build the WAR file using maven
-FROM maven:3.9.12-eclipse-temurin-11-alpine AS builder
+FROM maven:3.9.12-eclipse-temurin-25-alpine AS builder
 WORKDIR /app
 
 # Copy the pom.xml and download dependencies
@@ -23,13 +23,17 @@ RUN mvn test
 RUN mvn -T 4 package -DskipTests -X
 
 # Stage 2: Deploy WAR to Tomcat
-FROM tomcat:9-jdk11
+FROM tomcat:11-jdk25
 
 # Remove default web apps
 RUN rm -rf /usr/local/tomcat/webapps/*
 
-# Copy the WAR file from the builder stage to Tomcat's webapps directory
-COPY --from=builder /app/java/bin/deploy/CustomJavaBridge.war /usr/local/tomcat/webapps/cc-development.war
+# The PHP/Java Bridge uses the old javax.servlet classes, which Tomcat 10 renamed to
+# jakarta.servlet. Convert the WAR with the migration tool that ships with Tomcat.
+COPY --from=builder /app/java/bin/deploy/CustomJavaBridge.war /tmp/CustomJavaBridge.war
+RUN java -jar /usr/local/tomcat/lib/jakartaee-migration-*-shaded.jar \
+    /tmp/CustomJavaBridge.war /usr/local/tomcat/webapps/cc-development.war \
+ && rm /tmp/CustomJavaBridge.war
 
 # The tablet compiles player code against this JAR. PHP passes its path to Tomcat
 # (see app/java/TabletCompilerService.php), so it must match the PHP container's layout.
