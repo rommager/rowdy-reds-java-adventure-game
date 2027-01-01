@@ -1,6 +1,6 @@
 .git/
 .gitignore
 docker/
-java/bin
+classic/java/bin
 *.jar
 *.war

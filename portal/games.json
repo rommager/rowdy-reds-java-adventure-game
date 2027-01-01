@@ -1,0 +1,11 @@
+{
+  "games": [
+    {
+      "title": "Quest of Count Castle",
+      "edition": "Classic, 2015",
+      "description": "Explore Count Castle with Rowdy Red and write real Java code to solve its puzzles.",
+      "url": "classic/",
+      "image": "classic/img/Quest of Count Castle/castleEntrance.png"
+    }
+  ]
+}

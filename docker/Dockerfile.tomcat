@@ -3,15 +3,15 @@ FROM maven:3.9.12-eclipse-temurin-25-alpine AS builder
 WORKDIR /app
 
 # Copy the pom.xml and download dependencies
-COPY pom.xml pom.xml
+COPY classic/pom.xml pom.xml
 RUN mvn dependency:go-offline
 
 # Copy the source code and war template
-COPY .classpath .classpath
-COPY .externalToolBuilders/ .externalToolBuilders/
-COPY .settings/ .settings/
-COPY build.xml build.xml
-COPY java/ java/
+COPY classic/.classpath .classpath
+COPY classic/.externalToolBuilders/ .externalToolBuilders/
+COPY classic/.settings/ .settings/
+COPY classic/build.xml build.xml
+COPY classic/java/ java/
 
 # Clean the project to ensure a fresh build
 RUN mvn clean
@@ -36,8 +36,8 @@ RUN java -jar /usr/local/tomcat/lib/jakartaee-migration-*-shaded.jar \
  && rm /tmp/CustomJavaBridge.war
 
 # The tablet compiles player code against this JAR. PHP passes its path to Tomcat
-# (see app/java/TabletCompilerService.php), so it must match the PHP container's layout.
-COPY --from=builder /app/java/war-template/WEB-INF/lib/edu.radford.rowdyred.jar /var/www/java/war-template/WEB-INF/lib/edu.radford.rowdyred.jar
+# (see classic/app/java/TabletCompilerService.php), so it must match the PHP container's layout.
+COPY --from=builder /app/java/war-template/WEB-INF/lib/edu.radford.rowdyred.jar /var/www/classic/java/war-template/WEB-INF/lib/edu.radford.rowdyred.jar
 
 EXPOSE 8080
 CMD ["catalina.sh", "run"]
