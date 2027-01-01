@@ -15,7 +15,7 @@ use \game\GameBuilder;
 use \game\Player;
 use \playable\System;
 use \util\PubSubMessageQueue;
-use \Opis\Closure\SerializableClosure;
+use function \Opis\Closure\unserialize;
 
 final class GameState
 {
@@ -206,7 +206,6 @@ final class GameState
       $this->messageQueues[$queue] = array (
         'subscribers' => array(),
       );
-    $subscriber = new SerializableClosure($subscriber);
     array_push($this->messageQueues[$queue]['subscribers'], $subscriber);
     PubSubMessageQueue::subscribe($queue, $subscriber);
   }

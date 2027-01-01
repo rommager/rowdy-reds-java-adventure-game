@@ -3,7 +3,7 @@
   "description": "Game description",
   "require": {
     "php-di/phpdoc-reader": "^2.0",
-    "opis/closure": "^2.1"
+    "opis/closure": "^4.5"
   },
   "license": "Proprietary",
   "authors": [

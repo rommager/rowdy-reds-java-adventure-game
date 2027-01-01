@@ -9,6 +9,7 @@ require_once __DIR__.'/../game/GameBuilder.php';
 require_once __DIR__.'/../util/Resolver.php';
 
 use \game\GameBuilder;
+use function \Opis\Closure\serialize;
 
 /**
  *  GameEngine manages the game state across many page loads
